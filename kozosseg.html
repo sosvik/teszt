@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trance Zene | Közösség és ajánló</title>
+  <meta name="description" content="Kedvenc trance dal beküldése űrlapon keresztül, valamint hasznos nemzetközi trance rádiók és weboldalak gyűjteménye.">
+  <meta name="keywords" content="trance közösség, dalajánló, trance rádió, 1001Tracklists, DI.FM">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Open+Sans:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="./stiluslap.css" rel="stylesheet">
+</head>
+<body id="top">
+  <header class="fejlec">
+    <div class="kontener nav-belso">
+      <a href="./index.html" class="logo">Trance <span>Zene</span></a>
+      <input type="checkbox" id="menu-kapcsolo" class="menu-kapcsolo">
+      <label for="menu-kapcsolo" class="menu-gomb" title="Menü megnyitása">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <nav class="fo-nav">
+        <ul>
+          <li><a href="./index.html">Kezdőlap</a></li>
+          <li><a href="./tortenet.html">Történet</a></li>
+          <li><a href="./almufajok.html">Alműfajok</a></li>
+          <li><a href="./eloadok.html">Előadók</a></li>
+          <li><a href="./fesztivalok.html">Fesztiválok</a></li>
+          <li><a href="./kozosseg.html" class="aktiv">Közösség</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <aside id="bpm-panel">
+    <div class="bpm-belso">
+      <div class="bpm-ful"><span>BPM lista</span></div>
+      <div class="bpm-tartalom">
+        <h3>Jellemző tempók</h3>
+        <ul>
+          <li><strong>Progressive:</strong> 126&ndash;134 BPM</li>
+          <li><strong>Classic:</strong> 132&ndash;138 BPM</li>
+          <li><strong>Vocal:</strong> 128&ndash;138 BPM</li>
+          <li><strong>Uplifting:</strong> 138&ndash;142 BPM</li>
+          <li><strong>Tech Trance:</strong> 136&ndash;144 BPM</li>
+          <li><strong>Psytrance:</strong> 138&ndash;148 BPM</li>
+        </ul>
+      </div>
+    </div>
+  </aside>
+
+  <main>
+    <section class="aloldal-fej">
+      <div class="kontener">
+        <h1>Közösség és dalajánló</h1>
+        <p>
+          Ha van egy kedvenc trance számod, amit másoknak is ajánlanál, itt beküldheted. Az oldal alján
+          pedig összegyűjtöttem pár olyan weboldalt, ahol rendszeresen lehet új zenéket találni.
+        </p>
+      </div>
+    </section>
+
+    <section class="szekcio">
+      <div class="kontener">
+        <h2>Ajánlj egy trance számot</h2>
+        <p class="bevezeto-szoveg">
+          A csillaggal (*) jelölt mezőket mindenképp töltsd ki küldés előtt.
+        </p>
+
+        <div class="urlap-doboz">
+          <form class="urlap" action="./kozosseg.html" method="get">
+            <fieldset>
+              <legend>Alapadatok</legend>
+              <div class="urlap-sor">
+                <div class="urlap-mezo">
+                  <label for="nev">Név vagy becenév *</label>
+                  <input type="text" name="nev" id="nev" placeholder="Pl. Bence" required>
+                </div>
+                <div class="urlap-mezo">
+                  <label for="email">E-mail cím *</label>
+                  <input type="email" name="email" id="email" placeholder="pelda@email.hu" required>
+                </div>
+              </div>
+              <div class="urlap-sor">
+                <div class="urlap-mezo">
+                  <label for="elso-elmeny">Mikor hallottál először trance-t?</label>
+                  <input type="date" name="elso_elmeny" id="elso-elmeny">
+                </div>
+                <div class="urlap-mezo">
+                  <label for="evek">Hány éve hallgatsz elektronikus zenét?</label>
+                  <input type="number" name="evek" id="evek" min="0" max="45" value="3">
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>Zenei ízlés és ajánlás</legend>
+
+              <p><strong>Kedvenc alműfaj:</strong></p>
+              <div class="valaszto-sor">
+                <span class="valaszto-elem">
+                  <input type="radio" name="almufaj" id="m-uplifting" value="uplifting" checked>
+                  <label for="m-uplifting">Uplifting Trance</label>
+                </span>
+                <span class="valaszto-elem">
+                  <input type="radio" name="almufaj" id="m-progressive" value="progressive">
+                  <label for="m-progressive">Progressive Trance</label>
+                </span>
+                <span class="valaszto-elem">
+                  <input type="radio" name="almufaj" id="m-psytrance" value="psytrance">
+                  <label for="m-psytrance">Psytrance</label>
+                </span>
+                <span class="valaszto-elem">
+                  <input type="radio" name="almufaj" id="m-classic" value="classic">
+                  <label for="m-classic">Classic / Tech Trance</label>
+                </span>
+              </div>
+
+              <p><strong>Mely rádióműsorokat szoktad hallgatni?</strong></p>
+              <div class="valaszto-sor">
+                <span class="valaszto-elem">
+                  <input type="checkbox" name="radio" id="r-asot" value="asot" checked>
+                  <label for="r-asot">A State of Trance</label>
+                </span>
+                <span class="valaszto-elem">
+                  <input type="checkbox" name="radio" id="r-abgt" value="abgt">
+                  <label for="r-abgt">Group Therapy (ABGT)</label>
+                </span>
+                <span class="valaszto-elem">
+                  <input type="checkbox" name="radio" id="r-fsoe" value="fsoe">
+                  <label for="r-fsoe">Future Sound of Egypt</label>
+                </span>
+                <span class="valaszto-elem">
+                  <input type="checkbox" name="radio" id="r-vonyc" value="vonyc">
+                  <label for="r-vonyc">VONYC Sessions</label>
+                </span>
+              </div>
+
+              <div class="urlap-sor">
+                <div class="urlap-mezo">
+                  <label for="kedvenc-eloado">Kedvenc előadó a felsoroltak közül</label>
+                  <select name="kedvenc_eloado" id="kedvenc-eloado" size="1">
+                    <option value="armin" selected>Armin van Buuren</option>
+                    <option value="pvd">Paul van Dyk</option>
+                    <option value="above_beyond">Above &amp; Beyond</option>
+                    <option value="tiesto">Tiësto (korai korszak)</option>
+                    <option value="ferry">Ferry Corsten</option>
+                    <option value="aly_fila">Aly &amp; Fila</option>
+                  </select>
+                </div>
+                <div class="urlap-mezo">
+                  <label for="fesztival-lista">Melyik fesztiválra mennél el? (több is jelölhető)</label>
+                  <select name="fesztival_lista" id="fesztival-lista" size="4" multiple>
+                    <option value="asot">A State of Trance (Rotterdam)</option>
+                    <option value="luminosity">Luminosity Beach Festival (Zandvoort)</option>
+                    <option value="transmission">Transmission (Prága)</option>
+                    <option value="dreamstate">Dreamstate (Kalifornia)</option>
+                  </select>
+                </div>
+              </div>
+
+              <label for="kedvenc-dal">Ajánlott dal és pár szó róla *</label>
+              <textarea name="kedvenc_dal" id="kedvenc-dal" cols="50" rows="5" placeholder="Pl. Paul van Dyk - For an Angel, régi klasszikus, ma is jól szól..." required></textarea>
+
+              <label for="koncertfoto">Saját koncertfotó csatolása (nem kötelező)</label>
+              <input type="file" name="koncertfoto" id="koncertfoto">
+
+              <input type="hidden" name="oldal" value="kozosseg">
+            </fieldset>
+
+            <fieldset>
+              <legend>Küldés</legend>
+              <div class="valaszto-sor">
+                <span class="valaszto-elem">
+                  <input type="checkbox" name="elfogad" id="elfogad" value="igen" required>
+                  <label for="elfogad">Hozzájárulok, hogy a beküldött ajánlás megjelenjen az oldalon *</label>
+                </span>
+              </div>
+              <input type="submit" value="Elküldés">
+              <input type="reset" value="Törlés">
+            </fieldset>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="szekcio szekcio-sotet">
+      <div class="kontener">
+        <h2>Ajánlott weboldalak és online rádiók</h2>
+        <p class="bevezeto-szoveg">
+          Néhány oldal, ahol heti műsorokat, teljes tracklistákat és régebbi kiadványokat is meg lehet találni:
+        </p>
+
+        <ul class="lista-doboz">
+          <li><strong>A State of Trance:</strong> heti rádióműsor, dallisták és hírek &ndash; <a href="https://www.astateoftrance.com/" target="_blank">astateoftrance.com</a></li>
+          <li><strong>DI.FM Trance:</strong> egész nap szóló online rádió, külön csatornákkal az egyes alműfajokra &ndash; <a href="https://www.di.fm/trance" target="_blank">di.fm/trance</a></li>
+          <li><strong>1001Tracklists:</strong> élő DJ-szettek számlistái egy helyen &ndash; <a href="https://www.1001tracklists.com/" target="_blank">1001tracklists.com</a></li>
+          <li><strong>Discogs Trance:</strong> lemez- és kiadványadatbázis 1990-től napjainkig &ndash; <a href="https://www.discogs.com/style/trance" target="_blank">discogs.com/style/trance</a></li>
+          <li><strong>TranceFix:</strong> külföldi rajongói fórum friss megjelenésekkel és véleményekkel &ndash; <a href="https://www.trancefix.nl/" target="_blank">trancefix.nl</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lablec">
+    <div class="kontener">
+      <div class="lablec-sor">
+        <div class="lablec-oszlop">
+          <h3>Trance Zene</h3>
+          <p>
+            Ismeretterjesztő oldal a trance zenei műfajról, annak kialakulásáról,
+            alműfajairól és fesztiválkultúrájáról.
+          </p>
+        </div>
+        <div class="lablec-oszlop">
+          <h3>Oldalak</h3>
+          <ul class="lablec-lista">
+            <li><a href="./index.html">Kezdőlap</a></li>
+            <li><a href="./tortenet.html">Történet</a></li>
+            <li><a href="./almufajok.html">Alműfajok</a></li>
+            <li><a href="./eloadok.html">Előadók</a></li>
+            <li><a href="./fesztivalok.html">Fesztiválok</a></li>
+            <li><a href="./kozosseg.html">Közösség</a></li>
+          </ul>
+        </div>
+        <div class="lablec-oszlop">
+          <h3>Hasznos linkek</h3>
+          <ul class="lablec-lista">
+            <li><a href="https://www.astateoftrance.com/" target="_blank">A State of Trance</a></li>
+            <li><a href="https://www.armadamusic.com/" target="_blank">Armada Music</a></li>
+            <li><a href="https://anjunabeats.com/" target="_blank">Anjunabeats</a></li>
+            <li><a href="https://www.di.fm/trance" target="_blank">DI.FM Trance rádió</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="lablec-also">
+        <p>&copy; 2026 Trance Zene &ndash; Weblapkészítés projektmunka</p>
+        <a href="#top" class="fel-link">Oldal tetejére</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
